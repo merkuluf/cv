@@ -6,145 +6,65 @@
   <title>Maxim Merkulov | CV</title>
   <meta name="description" content="Maxim Merkulov’s full-stack engineering CV.">
   <style>
+    html { -webkit-text-size-adjust: 100%; }
     html, body { margin: 0; background: #fff; color: #000; }
-    main { max-width: 603px; margin: 0 auto; }
-    svg { display: block; width: 100%; height: auto; }
-    svg a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-    @page { size: 603pt 1071pt; margin: 0; }
-    @media print { main { max-width: none; width: 603pt; margin: 0; } }
-
-    .mobile { display: none; }
-    @media screen and (max-width: 600px) {
-      main { max-width: none; }
-      main > svg { display: none; }
-      .mobile {
-        display: block;
-        padding: 22px 14px 30px;
-        padding-left: max(14px, env(safe-area-inset-left));
-        padding-right: max(14px, env(safe-area-inset-right));
-        font: 16px/1.46 "Times New Roman", "Liberation Serif", Times, serif;
-        overflow-wrap: anywhere;
-        -webkit-text-size-adjust: 100%;
-      }
-      .mobile header { text-align: center; margin-bottom: 24px; }
-      .mobile header h1 { font-size: clamp(26px, 7.8vw, 38px); line-height: 1.12; font-weight: normal; margin: 0 0 8px; }
-      .mobile header p { font-size: 15px; margin: 0; }
-      .mobile a { color: #06c; text-underline-offset: .15em; }
-      .mobile section { margin-top: 21px; }
-      .mobile h2 { font-size: 19px; line-height: 1.25; font-weight: normal; border-bottom: 1px solid #868686; padding-bottom: 4px; margin: 0 0 9px; }
-      .mobile p { margin: 0; }
-      .mobile dl { margin: 0; }
-      .mobile dl div { display: grid; grid-template-columns: minmax(0, 6.3rem) minmax(0, 1fr); column-gap: 7px; margin: 0 0 6px; }
-      .mobile dt { font-weight: bold; }
-      .mobile dd { margin: 0; }
-      .mobile article + article { margin-top: 23px; }
-      .mobile h3 { font-size: 18px; line-height: 1.22; margin: 0 0 3px; }
-      .mobile .dates { font-size: 15px; font-style: italic; }
-      .mobile .stack { margin: 6px 0; }
-      .mobile ul { padding-left: 1.1em; margin: 6px 0 0; }
-      .mobile li + li { margin-top: 5px; }
+    body { font: 16px/1.4 "Times New Roman", "Liberation Serif", Times, serif; }
+    /* Narrow column keeps lines PDF-like on wide screens instead of stretching into one long line */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 56px) max(16px, env(safe-area-inset-right)) 48px max(16px, env(safe-area-inset-left));
+      overflow-wrap: break-word;
     }
-    @media screen and (max-width: 350px) {
-      .mobile dl div { grid-template-columns: 1fr; }
+    a { color: #0068da; text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+    p, ul, dl, dd { margin: 0; }
+
+    header { text-align: center; }
+    h1 { font-size: clamp(26px, 6.5vw, 38px); line-height: 1.12; font-weight: normal; letter-spacing: .02em; margin: 0 0 8px; }
+    header p { font-size: 15px; }
+
+    section { margin-top: 26px; }
+    h2 { font-size: clamp(19px, 3vw, 22px); line-height: 1.25; font-weight: normal; border-bottom: 1px solid #868686; padding-bottom: 3px; margin: 0 0 10px; }
+
+    dl div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); column-gap: 8px; margin-bottom: 4px; }
+    dt { font-weight: bold; }
+
+    .profile { text-indent: 2.4em; text-align: justify; hyphens: auto; }
+
+    article + article { margin-top: 24px; }
+    .role { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 16px; }
+    h3 { font-size: 18px; line-height: 1.22; margin: 0; }
+    .dates { font-size: 15px; font-style: italic; white-space: nowrap; }
+    .stack { margin: 4px 0 6px; }
+    ul { padding-left: 1.4em; }
+    li + li { margin-top: 4px; }
+
+    @media (max-width: 560px) {
+      .role { flex-direction: column; }
+      .profile { text-align: left; }
+    }
+    @media (max-width: 350px) {
+      dl div { grid-template-columns: 1fr; }
+    }
+
+    @page { size: A4; margin: 14mm 12mm; }
+    @media print {
+      body { font-size: 11pt; }
+      main { max-width: none; padding: 0; }
+      article { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
 <main aria-label="Maxim Merkulov’s résumé">
-<svg xmlns="http://www.w3.org/2000/svg" width="603" height="1071" viewBox="0 0 603 1071" role="document" aria-labelledby="cv-title" font-family="Times New Roman, Liberation Serif, Times, serif">
-  <title id="cv-title">Maxim Merkulov | CV</title>
-  <rect width="603" height="1071" fill="white"/>
-    <line x1="38" y1="109" x2="565" y2="109" stroke="#868686" stroke-width="0.65"/>
-    <line x1="38" y1="201" x2="565" y2="201" stroke="#868686" stroke-width="0.65"/>
-    <line x1="38" y1="308" x2="565" y2="308" stroke="#868686" stroke-width="0.65"/>
-    <text x="168.89" y="51.00" font-size="28.00" textLength="265.22" lengthAdjust="spacingAndGlyphs" role="heading" aria-level="1" xml:space="preserve">MAXIM MERKULOV</text>
-    <a href="https://t.me/merkuluf" aria-label="Telegram @merkuluf"><text x="171.42" y="74.00" font-size="11.50" fill="#0068da" textLength="52.74" lengthAdjust="spacingAndGlyphs" xml:space="preserve">@merkuluf</text></a>
-    <text x="224.17" y="74.00" font-size="11.50" textLength="207.40" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> | 28 years old | Open to remote opportunities</text>
-    <text x="38.00" y="103.00" font-size="16.50" textLength="125.57" lengthAdjust="spacingAndGlyphs" role="heading" aria-level="2" xml:space="preserve">TECHNOLOGIES</text>
-    <text x="38.00" y="126.20" font-size="11.30" font-weight="bold" textLength="52.12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Languages</text>
-    <text x="111.00" y="126.20" font-size="11.30" textLength="129.17" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Python, JS/TypeScript, Bash</text>
-    <text x="38.00" y="140.20" font-size="11.30" font-weight="bold" textLength="44.99" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Frontend</text>
-    <text x="111.00" y="140.20" font-size="11.30" textLength="360.49" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Vue 3, Pinia, React, Next, Vite, TanStack, Effector, Vitest, Playwright, Tailwind</text>
-    <text x="38.00" y="154.20" font-size="11.30" font-weight="bold" textLength="42.07" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Backend</text>
-    <text x="111.00" y="154.20" font-size="11.30" textLength="366.27" lengthAdjust="spacingAndGlyphs" xml:space="preserve">FastAPI, Flask, Redis, RabbitMQ, SQL, Docker (Compose, Swarm), Kubernetes</text>
-    <text x="38.00" y="168.20" font-size="11.30" font-weight="bold" textLength="25.33" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Tools</text>
-    <text x="111.00" y="168.20" font-size="11.30" textLength="320.16" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Git, GitHub/GitLab CI/CD, *nix, NGINX, Grafana, Prometheus, AWS</text>
-    <text x="38.00" y="195.00" font-size="16.50" textLength="66.93" lengthAdjust="spacingAndGlyphs" role="heading" aria-level="2" xml:space="preserve">PROFILE</text>
-    <text x="74.00" y="219.50" font-size="11.30" textLength="490.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Full-stack engineer with 4+ years of experience, specializing in frontend development for high-traffic</text>
-    <text x="38.00" y="233.48" font-size="11.30" textLength="526.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Telegram Mini Apps, CRM systems, and SaaS products. I drive cross-codebase platform initiatives, including state-</text>
-    <text x="38.00" y="247.46" font-size="11.30" textLength="526.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">management and typing migrations, internal npm libraries, and end-to-end testing infrastructure. I also bring technical</text>
-    <text x="38.00" y="261.44" font-size="11.30" textLength="526.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">leadership experience: I led a team of six engineers and shaped architecture and release processes. Strong Python/</text>
-    <text x="38.00" y="275.42" font-size="11.30" textLength="321.65" lengthAdjust="spacingAndGlyphs" xml:space="preserve">FastAPI expertise enables me to deliver full-stack solutions end to end.</text>
-    <text x="38.00" y="302.00" font-size="16.50" textLength="100.83" lengthAdjust="spacingAndGlyphs" role="heading" aria-level="2" xml:space="preserve">EXPERIENCE</text>
-    <text x="38.00" y="329.00" font-size="13.30" font-weight="bold" textLength="224.84" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Alpha-Doc | Senior Frontend Developer</text>
-    <text x="450.47" y="329.00" font-size="12.00" font-style="italic" textLength="114.53" lengthAdjust="spacingAndGlyphs" xml:space="preserve">January 2026 – Present</text>
-    <text x="38.00" y="346.20" font-size="11.30" textLength="347.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Vue 3.5, TypeScript, Vite 6, Pinia 3, Playwright, Vitest, Sentry, Bitbucket CI.</text>
-    <text x="43.00" y="364.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="364.30" font-size="11.30" textLength="486.91" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Led the migration from a custom Vuex adapter to typed Pinia stores (~50 stores), adding explicit pagination</text>
-    <text x="59.00" y="378.08" font-size="11.30" textLength="498.60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">and request cancellation with AbortController to prevent race conditions and separate forbidden, business, and</text>
-    <text x="59.00" y="391.86" font-size="11.30" textLength="83.45" lengthAdjust="spacingAndGlyphs" xml:space="preserve">unexpected errors.</text>
-    <text x="43.00" y="407.80" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="407.80" font-size="11.30" textLength="478.31" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Migrated the codebase from JavaScript to TypeScript incrementally (common → core → document, ~140</text>
-    <text x="59.00" y="421.58" font-size="11.30" textLength="234.04" lengthAdjust="spacingAndGlyphs" xml:space="preserve">files), bringing TypeScript coverage in src to 100%.</text>
-    <text x="43.00" y="437.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="437.30" font-size="11.30" textLength="504.61" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Solely developed and maintain two internal npm libraries with versioning, tests, and documentation—including</text>
-    <text x="59.00" y="451.08" font-size="11.30" textLength="474.34" lengthAdjust="spacingAndGlyphs" xml:space="preserve">a Tiptap-based text editor (~12K LOC) with a custom Markdown layer on top of ProseMirror that avoids</text>
-    <text x="59.00" y="464.86" font-size="11.30" textLength="88.28" lengthAdjust="spacingAndGlyphs" xml:space="preserve">HTML for security.</text>
-    <text x="43.00" y="480.80" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="480.80" font-size="11.30" textLength="490.16" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Built the Playwright end-to-end testing infrastructure from scratch, including Page Objects and API gateway</text>
-    <text x="59.00" y="494.58" font-size="11.30" textLength="391.63" lengthAdjust="spacingAndGlyphs" xml:space="preserve">mocks, covering critical user flows with only one QA engineer supporting the product.</text>
-    <text x="38.00" y="521.00" font-size="13.30" font-weight="bold" textLength="239.73" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Herbarium Games | Full-stack Team Lead</text>
-    <text x="399.03" y="521.00" font-size="12.00" font-style="italic" textLength="165.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">September 2024 – November 2025</text>
-    <text x="38.00" y="538.20" font-size="11.30" textLength="494.42" lengthAdjust="spacingAndGlyphs" xml:space="preserve">FastAPI, SQLAlchemy, RabbitMQ, Redis, *nix, Docker (Compose, Swarm), Aiogram, React, Effector, RTK.</text>
-    <text x="43.00" y="556.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="556.30" font-size="11.30" textLength="483.75" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Led a full-stack team of six engineers building a high-traffic Telegram Mini App serving ~30K daily active</text>
-    <text x="59.00" y="570.08" font-size="11.30" textLength="26.05" lengthAdjust="spacingAndGlyphs" xml:space="preserve">users.</text>
-    <text x="43.00" y="585.80" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="585.80" font-size="11.30" textLength="464.44" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Owned task decomposition, sprint planning, and delivery oversight, ensuring predictable timelines and</text>
-    <text x="59.00" y="599.58" font-size="11.30" textLength="137.35" lengthAdjust="spacingAndGlyphs" xml:space="preserve">consistently high code quality.</text>
-    <text x="43.00" y="615.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="615.30" font-size="11.30" textLength="498.44" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Conducted detailed code reviews, maintained architectural integrity, and introduced engineering best practices</text>
-    <text x="59.00" y="629.08" font-size="11.30" textLength="72.48" lengthAdjust="spacingAndGlyphs" xml:space="preserve">across the team.</text>
-    <text x="43.00" y="644.80" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="644.80" font-size="11.30" textLength="334.20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Contributed hands-on, personally implementing business-critical features.</text>
-    <text x="43.00" y="660.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="660.30" font-size="11.30" textLength="487.84" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Owned deployment pipelines built with Docker, Swarm, and GitLab CI/CD, ensuring stable and predictable</text>
-    <text x="59.00" y="674.08" font-size="11.30" textLength="38.58" lengthAdjust="spacingAndGlyphs" xml:space="preserve">releases.</text>
-    <text x="38.00" y="700.50" font-size="13.30" font-weight="bold" textLength="189.45" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Coffee-Var | Full-stack Developer</text>
-    <text x="429.71" y="700.50" font-size="12.00" font-style="italic" textLength="135.29" lengthAdjust="spacingAndGlyphs" xml:space="preserve">July 2023 – December 2025</text>
-    <text x="38.00" y="717.70" font-size="11.30" textLength="348.61" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Python, FastAPI, SQLAlchemy, Redis, Figma, React, Swiper.js, *nix (Bash).</text>
-    <text x="43.00" y="735.80" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="735.80" font-size="11.30" textLength="463.93" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Designed and built the backend for a CRM system and integrated it with the Vendista ordering system.</text>
-    <text x="43.00" y="751.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="751.30" font-size="11.30" textLength="385.60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Created a reusable UI component library and built the product interface from scratch.</text>
-    <text x="43.00" y="766.80" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="766.80" font-size="11.30" textLength="415.99" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Built a reliable delivery pipeline, improving deployment stability and development velocity.</text>
-    <text x="43.00" y="782.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="782.30" font-size="11.30" textLength="311.47" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Implemented 100% of the backend and frontend code independently.</text>
-    <text x="38.00" y="808.50" font-size="13.30" font-weight="bold" textLength="202.43" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ACloud LLC | Full-stack Developer</text>
-    <text x="437.03" y="808.50" font-size="12.00" font-style="italic" textLength="127.97" lengthAdjust="spacingAndGlyphs" xml:space="preserve">June 2022 – October 2023</text>
-    <text x="38.00" y="825.70" font-size="11.30" textLength="392.54" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Nest.js + TronWeb, Python, FastAPI, React, RTK, Aiogram, Figma, *nix, TMA, LLM.</text>
-    <text x="43.00" y="843.80" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="843.80" font-size="11.30" textLength="472.97" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Migrated infrastructure from Heroku to AWS (EC2, S3, and RDS), reducing monthly costs by more than</text>
-    <text x="59.00" y="857.58" font-size="11.30" textLength="33.90" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$2,000.</text>
-    <text x="43.00" y="873.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="873.30" font-size="11.30" textLength="326.55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Streamlined the checkout flow, increasing conversion and sales by 20%.</text>
-    <text x="43.00" y="888.80" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="888.80" font-size="11.30" textLength="335.39" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Developed and launched a Telegram bot for users who do not use the API.</text>
-    <text x="43.00" y="904.30" font-size="11.30" xml:space="preserve">•</text>
-    <text x="59.00" y="904.30" font-size="11.30" textLength="504.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Integrated the OpenAI API to automatically classify user requests, improving the accuracy and efficiency of the</text>
-    <text x="59.00" y="918.08" font-size="11.30" textLength="97.59" lengthAdjust="spacingAndGlyphs" xml:space="preserve">technical support bot.</text>
-</svg>
-
-<div class="mobile">
   <header><h1>MAXIM MERKULOV</h1><p><a href="https://t.me/merkuluf">@merkuluf</a> | 28 years old | Open to remote opportunities</p></header>
-  <section aria-labelledby="mobile-tech"><h2 id="mobile-tech">TECHNOLOGIES</h2><dl><div><dt>Languages</dt><dd>Python, JS/TypeScript, Bash</dd></div>
+  <section aria-labelledby="tech"><h2 id="tech">TECHNOLOGIES</h2><dl><div><dt>Languages</dt><dd>Python, JS/TypeScript, Bash</dd></div>
 <div><dt>Frontend</dt><dd>Vue 3, Pinia, React, Next, Vite, TanStack, Effector, Vitest, Playwright, Tailwind</dd></div>
 <div><dt>Backend</dt><dd>FastAPI, Flask, Redis, RabbitMQ, SQL, Docker (Compose, Swarm), Kubernetes</dd></div>
 <div><dt>Tools</dt><dd>Git, GitHub/GitLab CI/CD, *nix, NGINX, Grafana, Prometheus, AWS</dd></div></dl></section>
-  <section aria-labelledby="mobile-profile"><h2 id="mobile-profile">PROFILE</h2><p>Full-stack engineer with 4+ years of experience, specializing in frontend development for high-traffic Telegram Mini Apps, CRM systems, and SaaS products. I drive cross-codebase platform initiatives, including state-management and typing migrations, internal npm libraries, and end-to-end testing infrastructure. I also bring technical leadership experience: I led a team of six engineers and shaped architecture and release processes. Strong Python/FastAPI expertise enables me to deliver full-stack solutions end to end.</p></section>
-  <section aria-labelledby="mobile-exp"><h2 id="mobile-exp">EXPERIENCE</h2><article><h3>Alpha-Doc | Senior Frontend Developer</h3><p class="dates">January 2026 – Present</p><p class="stack">Vue 3.5, TypeScript, Vite 6, Pinia 3, Playwright, Vitest, Sentry, Bitbucket CI.</p><ul><li>Led the migration from a custom Vuex adapter to typed Pinia stores (~50 stores), adding explicit pagination and request cancellation with AbortController to prevent race conditions and separate forbidden, business, and unexpected errors.</li><li>Migrated the codebase from JavaScript to TypeScript incrementally (common → core → document, ~140 files), bringing TypeScript coverage in src to 100%.</li><li>Solely developed and maintain two internal npm libraries with versioning, tests, and documentation—including a Tiptap-based text editor (~12K LOC) with a custom Markdown layer on top of ProseMirror that avoids HTML for security.</li><li>Built the Playwright end-to-end testing infrastructure from scratch, including Page Objects and API gateway mocks, covering critical user flows with only one QA engineer supporting the product.</li></ul></article><article><h3>Herbarium Games | Full-stack Team Lead</h3><p class="dates">September 2024 – November 2025</p><p class="stack">FastAPI, SQLAlchemy, RabbitMQ, Redis, *nix, Docker (Compose, Swarm), Aiogram, React, Effector, RTK.</p><ul><li>Led a full-stack team of six engineers building a high-traffic Telegram Mini App serving ~30K daily active users.</li><li>Owned task decomposition, sprint planning, and delivery oversight, ensuring predictable timelines and consistently high code quality.</li><li>Conducted detailed code reviews, maintained architectural integrity, and introduced engineering best practices across the team.</li><li>Contributed hands-on, personally implementing business-critical features.</li><li>Owned deployment pipelines built with Docker, Swarm, and GitLab CI/CD, ensuring stable and predictable releases.</li></ul></article><article><h3>Coffee-Var | Full-stack Developer</h3><p class="dates">July 2023 – December 2025</p><p class="stack">Python, FastAPI, SQLAlchemy, Redis, Figma, React, Swiper.js, *nix (Bash).</p><ul><li>Designed and built the backend for a CRM system and integrated it with the Vendista ordering system.</li><li>Created a reusable UI component library and built the product interface from scratch.</li><li>Built a reliable delivery pipeline, improving deployment stability and development velocity.</li><li>Implemented 100% of the backend and frontend code independently.</li></ul></article><article><h3>ACloud LLC | Full-stack Developer</h3><p class="dates">June 2022 – October 2023</p><p class="stack">Nest.js + TronWeb, Python, FastAPI, React, RTK, Aiogram, Figma, *nix, TMA, LLM.</p><ul><li>Migrated infrastructure from Heroku to AWS (EC2, S3, and RDS), reducing monthly costs by more than $2,000.</li><li>Streamlined the checkout flow, increasing conversion and sales by 20%.</li><li>Developed and launched a Telegram bot for users who do not use the API.</li><li>Integrated the OpenAI API to automatically classify user requests, improving the accuracy and efficiency of the technical support bot.</li></ul></article></section>
-</div>
+  <section aria-labelledby="profile"><h2 id="profile">PROFILE</h2><p class="profile">Full-stack engineer with 4+ years of experience, specializing in frontend development for high-traffic Telegram Mini Apps, CRM systems, and SaaS products. I drive cross-codebase platform initiatives, including state-management and typing migrations, internal npm libraries, and end-to-end testing infrastructure. I also bring technical leadership experience: I led a team of six engineers and shaped architecture and release processes. Strong Python/FastAPI expertise enables me to deliver full-stack solutions end to end.</p></section>
+  <section aria-labelledby="exp"><h2 id="exp">EXPERIENCE</h2><article><div class="role"><h3>Alpha-Doc | Senior Frontend Developer</h3><p class="dates">January 2026 – Present</p></div><p class="stack">Vue 3.5, TypeScript, Vite 6, Pinia 3, Playwright, Vitest, Sentry, Bitbucket CI.</p><ul><li>Led the migration from a custom Vuex adapter to typed Pinia stores (~50 stores), adding explicit pagination and request cancellation with AbortController to prevent race conditions and separate forbidden, business, and unexpected errors.</li><li>Migrated the codebase from JavaScript to TypeScript incrementally (common → core → document, ~140 files), bringing TypeScript coverage in src to 100%.</li><li>Solely developed and maintain two internal npm libraries with versioning, tests, and documentation—including a Tiptap-based text editor (~12K LOC) with a custom Markdown layer on top of ProseMirror that avoids HTML for security.</li><li>Built the Playwright end-to-end testing infrastructure from scratch, including Page Objects and API gateway mocks, covering critical user flows with only one QA engineer supporting the product.</li></ul></article><article><div class="role"><h3>Herbarium Games | Full-stack Team Lead</h3><p class="dates">September 2024 – November 2025</p></div><p class="stack">FastAPI, SQLAlchemy, RabbitMQ, Redis, *nix, Docker (Compose, Swarm), Aiogram, React, Effector, RTK.</p><ul><li>Led a full-stack team of six engineers building a high-traffic Telegram Mini App serving ~30K daily active users.</li><li>Owned task decomposition, sprint planning, and delivery oversight, ensuring predictable timelines and consistently high code quality.</li><li>Conducted detailed code reviews, maintained architectural integrity, and introduced engineering best practices across the team.</li><li>Contributed hands-on, personally implementing business-critical features.</li><li>Owned deployment pipelines built with Docker, Swarm, and GitLab CI/CD, ensuring stable and predictable releases.</li></ul></article><article><div class="role"><h3>Coffee-Var | Full-stack Developer</h3><p class="dates">July 2023 – December 2025</p></div><p class="stack">Python, FastAPI, SQLAlchemy, Redis, Figma, React, Swiper.js, *nix (Bash).</p><ul><li>Designed and built the backend for a CRM system and integrated it with the Vendista ordering system.</li><li>Created a reusable UI component library and built the product interface from scratch.</li><li>Built a reliable delivery pipeline, improving deployment stability and development velocity.</li><li>Implemented 100% of the backend and frontend code independently.</li></ul></article><article><div class="role"><h3>ACloud LLC | Full-stack Developer</h3><p class="dates">June 2022 – October 2023</p></div><p class="stack">Nest.js + TronWeb, Python, FastAPI, React, RTK, Aiogram, Figma, *nix, TMA, LLM.</p><ul><li>Migrated infrastructure from Heroku to AWS (EC2, S3, and RDS), reducing monthly costs by more than $2,000.</li><li>Streamlined the checkout flow, increasing conversion and sales by 20%.</li><li>Developed and launched a Telegram bot for users who do not use the API.</li><li>Integrated the OpenAI API to automatically classify user requests, improving the accuracy and efficiency of the technical support bot.</li></ul></article></section>
 </main>
 </body>
 </html>
