@@ -1,33 +1,58 @@
 * { box-sizing: border-box; margin: 0; }
-body { background: #000; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+html { scroll-snap-type: y mandatory; }
+body { background: #000; color: #f5f5f7; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
 section {
-  min-height: 100svh; padding: clamp(80px, 11vh, 140px) 24px; overflow: hidden;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(56px, 8vh, 88px);
-  color: #f5f5f7;
+  --h: min(80svh, 860px); --w: calc(var(--h) * .46);
+  height: 100svh; overflow: hidden; scroll-snap-align: start; scroll-snap-stop: always;
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center;
+  padding-inline: max(6vw, calc(50vw - 680px));
 }
-.ember { background: radial-gradient(ellipse max(46vw, 380px) 44% at 50% 56%, #8f4a26 0, #6b3220 24%, #3d1a18 50%, #160a0b 76%, #000 100%) #000; }
-.blue { background: radial-gradient(ellipse max(50vw, 400px) 44% at 50% 56%, #3f7fae 0, #2b5f8e 24%, #173a60 50%, #081627 76%, #000 100%) #000; }
-.amber { background: radial-gradient(ellipse max(46vw, 380px) 44% at 50% 56%, #96601f 0, #704419 24%, #3f2412 50%, #160c07 76%, #000 100%) #000; }
-h1, h2 { font-size: clamp(48px, 6vw, 80px); font-weight: 600; line-height: 1.05; letter-spacing: -.03em; }
+h1, h2 { font-weight: 600; line-height: 1; letter-spacing: -.04em; }
+h1 { font-size: clamp(64px, 11vw, 168px); }
+h2 { font-size: clamp(48px, 7.4vw, 112px); }
+a { color: #86868b; text-decoration: none; }
+a:hover { color: #f5f5f7; }
 
-.screens { --w: 300px; display: flex; justify-content: center; perspective: 1500px; }
-.screens img {
-  width: var(--w); height: auto; aspect-ratio: 402 / 874; flex: none; object-fit: cover; object-position: top;
-  border-radius: calc(var(--w) * .14); background: #000;
-  box-shadow: 0 0 0 6px #0b0b0c, 0 0 0 7.5px #6e6e73, var(--edge, 0px) 1px 0 8px #2c2c2e, 0 50px 80px 0 #00000080;
+.blue { background: radial-gradient(ellipse 48% 50% at 67% 50%, #2f6c9c 0, #1f4c78 26%, #0f2a48 52%, #05101d 78%, #000 100%); }
+.ember { background: radial-gradient(ellipse 48% 50% at 67% 50%, #84412a 0, #5f2b20 26%, #361716 52%, #130809 78%, #000 100%); }
+.amber { background: radial-gradient(ellipse 48% 50% at 67% 50%, #85551c 0, #623c17 26%, #372010 52%, #130a06 78%, #000 100%); }
+
+.about {
+  display: flex; flex-direction: column; justify-content: center; gap: 28px; text-align: center;
+  background: radial-gradient(50% 60% at 14% 0, #7d4a1c, transparent), radial-gradient(44% 56% at 54% 0, #96462d, transparent), radial-gradient(44% 56% at 96% 0, #54202e, transparent);
 }
-.one img { --edge: 5px; transform: rotateX(10deg) rotateY(-20deg) rotateZ(5deg); }
-.two { gap: calc(var(--w) * .12); }
-.two img:first-child { --edge: -4px; transform: rotateY(18deg) rotateX(5deg) rotateZ(-3deg); }
-.two img:last-child { --edge: 4px; transform: translateY(36px) rotateY(-18deg) rotateX(5deg) rotateZ(3deg); }
-.three { gap: calc(var(--w) * .1); }
-.three img:nth-child(2) { z-index: 1; transform: translateZ(70px); }
-.three img:first-child { --edge: -4px; transform: translateY(24px) rotateY(28deg) rotateZ(-3deg); }
-.three img:last-child { --edge: 4px; transform: translateY(24px) rotateY(-28deg) rotateZ(3deg); }
+.about p { max-width: 34em; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.45; color: #c7c2bc; text-wrap: balance; }
+.about a { padding: 12px; font-size: 14px; }
 
-@media (max-width: 1050px) { .three { --w: 25vw; } }
-@media (max-width: 700px) {
-  .screens { --w: min(66vw, 290px); }
-  .two { --w: 38vw; }
-  .three { --w: 56vw; }
+.phones { display: flex; justify-content: center; gap: calc(var(--w) * .16); }
+.phone + .phone { transform: translateY(5svh); }
+.phone:has(+ .phone) { transform: translateY(-5svh); }
+.phone {
+  isolation: isolate; position: relative; width: var(--w); flex: none; padding: calc(var(--w) * .034);
+  border-radius: calc(var(--w) * .17);
+  background: linear-gradient(#000, #000) padding-box, linear-gradient(100deg, #8e8a86, #3a3836 9%, #55524f 50%, #35322f 91%, #a09b96) border-box;
+  border: calc(var(--w) * .011) solid transparent;
+  box-shadow: inset 0 0 0 1px #000, inset 0 0 2px 1.5px #ffffff30, 0 40px 90px #000000a6;
+}
+.phone::before, .phone::after {
+  content: ""; position: absolute; z-index: -1; width: calc(var(--w) * .014); border-radius: 2px;
+  background: linear-gradient(90deg, #2b2927, #8a8580, #2b2927);
+}
+.phone::before { left: calc(var(--w) * -.021); top: 19%; height: 4%; color: #5b5855; box-shadow: 0 calc(var(--w) * .16) 0 #5b5855, 0 calc(var(--w) * .19) 0 #5b5855, 0 calc(var(--w) * .32) 0 #5b5855, 0 calc(var(--w) * .35) 0 #5b5855; }
+.phone::after { right: calc(var(--w) * -.021); top: 30%; height: 12%; }
+.phone img { display: block; width: 100%; height: auto; aspect-ratio: 402 / 874; object-fit: cover; object-position: top; border-radius: calc(var(--w) * .13); }
+
+footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; padding: 40px 24px; scroll-snap-align: end; font-size: 15px; }
+footer a { padding: 12px; }
+
+@media (max-width: 1100px), (max-aspect-ratio: 1) {
+  section { --w: min(34svh, 60vw); grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; align-content: center; justify-items: center; gap: 6svh; padding-inline: 20px; }
+  section:has(.phone + .phone) { --w: min(34svh, 41vw); }
+  .phones { gap: calc(var(--w) * .1); }
+  .phone + .phone { transform: translateY(2.5svh); }
+  .phone:has(+ .phone) { transform: translateY(-2.5svh); }
+  .blue, .ember, .amber { background-size: 100% 100%; background-position: center; }
+  .blue { background-image: radial-gradient(ellipse 90% 44% at 50% 56%, #2f6c9c 0, #1f4c78 26%, #0f2a48 52%, #05101d 78%, #000 100%); }
+  .ember { background-image: radial-gradient(ellipse 90% 44% at 50% 56%, #84412a 0, #5f2b20 26%, #361716 52%, #130809 78%, #000 100%); }
+  .amber { background-image: radial-gradient(ellipse 90% 44% at 50% 56%, #85551c 0, #623c17 26%, #372010 52%, #130a06 78%, #000 100%); }
 }
