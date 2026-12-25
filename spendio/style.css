@@ -1,0 +1,33 @@
+* { box-sizing: border-box; margin: 0; }
+body { background: #000; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+section {
+  min-height: 100svh; padding: clamp(80px, 11vh, 140px) 24px; overflow: hidden;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(56px, 8vh, 88px);
+  color: #f5f5f7;
+}
+.ember { background: radial-gradient(ellipse max(46vw, 380px) 44% at 50% 56%, #8f4a26 0, #6b3220 24%, #3d1a18 50%, #160a0b 76%, #000 100%) #000; }
+.blue { background: radial-gradient(ellipse max(50vw, 400px) 44% at 50% 56%, #3f7fae 0, #2b5f8e 24%, #173a60 50%, #081627 76%, #000 100%) #000; }
+.amber { background: radial-gradient(ellipse max(46vw, 380px) 44% at 50% 56%, #96601f 0, #704419 24%, #3f2412 50%, #160c07 76%, #000 100%) #000; }
+h1, h2 { font-size: clamp(48px, 6vw, 80px); font-weight: 600; line-height: 1.05; letter-spacing: -.03em; }
+
+.screens { --w: 300px; display: flex; justify-content: center; perspective: 1500px; }
+.screens img {
+  width: var(--w); height: auto; aspect-ratio: 402 / 874; flex: none; object-fit: cover; object-position: top;
+  border-radius: calc(var(--w) * .14); background: #000;
+  box-shadow: 0 0 0 6px #0b0b0c, 0 0 0 7.5px #6e6e73, var(--edge, 0px) 1px 0 8px #2c2c2e, 0 50px 80px 0 #00000080;
+}
+.one img { --edge: 5px; transform: rotateX(10deg) rotateY(-20deg) rotateZ(5deg); }
+.two { gap: calc(var(--w) * .12); }
+.two img:first-child { --edge: -4px; transform: rotateY(18deg) rotateX(5deg) rotateZ(-3deg); }
+.two img:last-child { --edge: 4px; transform: translateY(36px) rotateY(-18deg) rotateX(5deg) rotateZ(3deg); }
+.three { gap: calc(var(--w) * .1); }
+.three img:nth-child(2) { z-index: 1; transform: translateZ(70px); }
+.three img:first-child { --edge: -4px; transform: translateY(24px) rotateY(28deg) rotateZ(-3deg); }
+.three img:last-child { --edge: 4px; transform: translateY(24px) rotateY(-28deg) rotateZ(3deg); }
+
+@media (max-width: 1050px) { .three { --w: 25vw; } }
+@media (max-width: 700px) {
+  .screens { --w: min(66vw, 290px); }
+  .two { --w: 38vw; }
+  .three { --w: 56vw; }
+}
